@@ -1,0 +1,6 @@
+[penumbra]
+name = "Maple Mono"
+description = "A rounded monospace, for a code-style bar."
+
+[shell]
+font_family = "Maple Mono"

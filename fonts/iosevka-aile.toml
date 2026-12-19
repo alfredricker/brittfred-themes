@@ -1,0 +1,6 @@
+[penumbra]
+name = "Iosevka Aile"
+description = "Narrow and quasi-proportional, from the Iosevka coding font."
+
+[shell]
+font_family = "Iosevka Aile"

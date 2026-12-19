@@ -1,0 +1,6 @@
+[penumbra]
+name = "Space Grotesk"
+description = "A grotesque with more character."
+
+[shell]
+font_family = "Space Grotesk"

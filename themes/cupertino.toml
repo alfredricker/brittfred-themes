@@ -6,6 +6,4 @@ frame = "mac"
 wallpaper = "anime_a_building_with_boats"
 widgets = "corner"
 bars = "menubar-dock"
-
-[noctalia.shell]
-font_family = "Inter"
+font = "inter"

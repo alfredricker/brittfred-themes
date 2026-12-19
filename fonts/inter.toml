@@ -1,0 +1,6 @@
+[penumbra]
+name = "Inter"
+description = "The default: neutral and very readable, close to Apple's San Francisco."
+
+[shell]
+font_family = "Inter"

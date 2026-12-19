@@ -1,0 +1,6 @@
+[penumbra]
+name = "Manrope"
+description = "Rounder and softer."
+
+[shell]
+font_family = "Manrope"

@@ -1,0 +1,6 @@
+[penumbra]
+name = "Outfit"
+description = "Round and geometric, friendly."
+
+[shell]
+font_family = "Outfit"

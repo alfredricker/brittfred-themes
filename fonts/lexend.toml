@@ -1,0 +1,6 @@
+[penumbra]
+name = "Lexend"
+description = "Wide and very easy to read."
+
+[shell]
+font_family = "Lexend"

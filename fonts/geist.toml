@@ -1,0 +1,6 @@
+[penumbra]
+name = "Geist"
+description = "Clean and modern, like Inter but a bit tighter."
+
+[shell]
+font_family = "Geist"

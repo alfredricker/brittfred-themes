@@ -1,0 +1,6 @@
+[penumbra]
+name = "IBM Plex Sans"
+description = "Technical and precise."
+
+[shell]
+font_family = "IBM Plex Sans"

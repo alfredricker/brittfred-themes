@@ -1,69 +1,72 @@
 # x, y: widget center as a fraction of the screen (0..1).
 # width, height: size in logical pixels on a 1920x1080 screen; scaled for others.
 # Anything else is passed to Noctalia as-is (see its desktop widget docs).
+#
+# Glass: a faint light card (dark on light themes) that the compositor
+# frosts (the desktop-widget blur rule in nix/home.nix), no text shadows.
 [penumbra]
 name = "Dashboard"
-description = "Big clock, weather, the song playing, and CPU/GPU/RAM/network graphs."
+description = "A glass clock with weather, the song playing and CPU, GPU, RAM and temperature bars in a row below it."
 
 [[widget]]
 id = "clock_main"
 type = "clock"
 x = 0.5
 y = 0.3056
-width = 520
-height = 170
-settings = { clock_style = "digital", format = "{:%H:%M}", center_text = true, background = false, shadow = true }
+width = 300
+height = 100
+settings = { clock_style = "digital", format = "{:%H:%M}", center_text = true, shadow = false, background = false }
 
 [[widget]]
 id = "weather_main"
 type = "weather"
-x = 0.2604
-y = 0.6667
-width = 400
-height = 300
-settings = { show_forecast = true, forecast_days = 4 }
+x = 0.3458
+y = 0.4583
+width = 280
+height = 150
+settings = { show_forecast = true, forecast_days = 3, shadow = false, background = true, background_color = "on_surface", background_opacity = 0.12, background_radius = 20, background_padding = 14 }
 
 [[widget]]
 id = "media_main"
 type = "media_player"
 x = 0.5
-y = 0.6667
-width = 420
-height = 300
-settings = { layout = "vertical", album_art_background = true, audio_visualizer = true, hide_when_no_media = false }
+y = 0.4583
+width = 280
+height = 150
+settings = { layout = "vertical", album_art_background = false, audio_visualizer = false, hide_when_no_media = false, shadow = false, background = true, background_color = "on_surface", background_opacity = 0.12, background_radius = 20, background_padding = 14 }
 
 [[widget]]
 id = "sysmon_cpu"
 type = "sysmon"
-x = 0.7396
-y = 0.5639
-width = 400
-height = 64
-settings = { display = "graph", stat = "cpu_usage", stat2 = "cpu_temp", show_label = true }
+x = 0.6542
+y = 0.4046
+width = 280
+height = 34
+settings = { display = "gauge", gauge_layout = "horizontal", stat = "cpu_usage", show_label = true, background = true, background_color = "on_surface", background_opacity = 0.12, background_radius = 12, background_padding = 6 }
 
 [[widget]]
 id = "sysmon_gpu"
 type = "sysmon"
-x = 0.7396
-y = 0.6324
-width = 400
-height = 64
-settings = { display = "graph", stat = "gpu_usage", stat2 = "gpu_temp", show_label = true }
+x = 0.6542
+y = 0.4407
+width = 280
+height = 34
+settings = { display = "gauge", gauge_layout = "horizontal", stat = "gpu_usage", show_label = true, background = true, background_color = "on_surface", background_opacity = 0.12, background_radius = 12, background_padding = 6 }
 
 [[widget]]
 id = "sysmon_ram"
 type = "sysmon"
-x = 0.7396
-y = 0.7009
-width = 400
-height = 64
-settings = { display = "graph", stat = "ram_pct", stat2 = "swap_pct", show_label = true }
+x = 0.6542
+y = 0.4769
+width = 280
+height = 34
+settings = { display = "gauge", gauge_layout = "horizontal", stat = "ram_pct", show_label = true, background = true, background_color = "on_surface", background_opacity = 0.12, background_radius = 12, background_padding = 6 }
 
 [[widget]]
-id = "sysmon_net"
+id = "sysmon_temp"
 type = "sysmon"
-x = 0.7396
-y = 0.7694
-width = 400
-height = 64
-settings = { display = "graph", stat = "net_rx", stat2 = "net_tx", show_label = true }
+x = 0.6542
+y = 0.513
+width = 280
+height = 34
+settings = { display = "gauge", gauge_layout = "horizontal", stat = "cpu_temp", show_label = true, background = true, background_color = "on_surface", background_opacity = 0.12, background_radius = 12, background_padding = 6 }

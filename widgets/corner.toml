@@ -1,30 +1,36 @@
+# x, y: widget center as a fraction of the screen (0..1).
+# width, height: size in logical pixels on a 1920x1080 screen; scaled for others.
+# Anything else is passed to Noctalia as-is (see its desktop widget docs).
+#
+# Glass: a faint light card (dark on light themes) that the compositor
+# frosts (the desktop-widget blur rule in nix/home.nix), no text shadows.
 [penumbra]
 name = "Corner"
-description = "Clock, weather and the song playing, stacked on the right."
+description = "A small glass stack in the top-right corner: clock, weather, and the song playing."
 
 [[widget]]
 id = "clock_corner"
 type = "clock"
-x = 0.84
-y = 0.2
-width = 420
-height = 150
-settings = { clock_style = "digital", format = "{:%I:%M}", center_text = true, background = false, shadow = true }
+x = 0.9219
+y = 0.1
+width = 260
+height = 84
+settings = { clock_style = "digital", format = "{:%I:%M}", center_text = true, shadow = false, background = true, background_color = "on_surface", background_opacity = 0.12, background_radius = 20, background_padding = 12 }
 
 [[widget]]
 id = "weather_corner"
 type = "weather"
-x = 0.84
-y = 0.42
-width = 380
-height = 240
-settings = { show_forecast = true, forecast_days = 3 }
+x = 0.9219
+y = 0.187
+width = 260
+height = 84
+settings = { show_forecast = false, shadow = false, background = true, background_color = "on_surface", background_opacity = 0.12, background_radius = 20, background_padding = 12 }
 
 [[widget]]
 id = "media_corner"
 type = "media_player"
-x = 0.84
-y = 0.7
-width = 380
-height = 260
-settings = { layout = "vertical", album_art_background = true, hide_when_no_media = true }
+x = 0.9219
+y = 0.2796
+width = 260
+height = 96
+settings = { layout = "horizontal", album_art_background = false, hide_when_no_media = true, shadow = false, background = true, background_color = "on_surface", background_opacity = 0.12, background_radius = 20, background_padding = 12 }
