@@ -13,3 +13,7 @@ radius = 3
 
 [colors]
 shadow = "#00000070"
+
+# Luciole: tighter, to match the 10 px windows.
+[luciole.browser]
+corner_radius_scale = 0.8

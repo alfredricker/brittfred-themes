@@ -4,3 +4,7 @@ description = "The default: neutral and very readable, close to Apple's San Fran
 
 [shell]
 font_family = "Inter"
+
+# GTK apps and Luciole (size stays as set).
+[gtk]
+font_family = "Inter"

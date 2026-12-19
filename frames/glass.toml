@@ -42,3 +42,7 @@ dim = 0.1
 [[window_rule]]
 opacity = 0.9
 blur = true
+
+# Luciole: rounded to match the 14 px window corners.
+[luciole.browser]
+corner_radius_scale = 1.4

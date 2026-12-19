@@ -4,3 +4,7 @@ description = "A grotesque with more character."
 
 [shell]
 font_family = "Space Grotesk"
+
+# GTK apps and Luciole (size stays as set).
+[gtk]
+font_family = "Space Grotesk"

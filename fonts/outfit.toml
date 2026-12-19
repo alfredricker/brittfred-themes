@@ -4,3 +4,7 @@ description = "Round and geometric, friendly."
 
 [shell]
 font_family = "Outfit"
+
+# GTK apps and Luciole (size stays as set).
+[gtk]
+font_family = "Outfit"

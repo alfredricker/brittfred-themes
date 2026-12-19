@@ -4,3 +4,7 @@ description = "Clean and modern, like Inter but a bit tighter."
 
 [shell]
 font_family = "Geist"
+
+# GTK apps and Luciole (size stays as set).
+[gtk]
+font_family = "Geist"

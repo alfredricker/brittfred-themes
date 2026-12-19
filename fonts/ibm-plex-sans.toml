@@ -4,3 +4,7 @@ description = "Technical and precise."
 
 [shell]
 font_family = "IBM Plex Sans"
+
+# GTK apps and Luciole (size stays as set).
+[gtk]
+font_family = "IBM Plex Sans"

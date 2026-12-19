@@ -68,3 +68,7 @@ curve = "spring:1,800"
 [[window_rule]]
 match.is_dialog = true
 title_bar_buttons = ["close"]
+
+# Luciole: Luciole's own corners, close to the 12 px windows.
+[luciole.browser]
+corner_radius_scale = 1.0

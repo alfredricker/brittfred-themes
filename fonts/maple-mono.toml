@@ -4,3 +4,7 @@ description = "A rounded monospace, for a code-style bar."
 
 [shell]
 font_family = "Maple Mono"
+
+# GTK apps and Luciole (size stays as set).
+[gtk]
+font_family = "Maple Mono"

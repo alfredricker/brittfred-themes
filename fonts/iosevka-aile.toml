@@ -4,3 +4,7 @@ description = "Narrow and quasi-proportional, from the Iosevka coding font."
 
 [shell]
 font_family = "Iosevka Aile"
+
+# GTK apps and Luciole (size stays as set).
+[gtk]
+font_family = "Iosevka Aile"

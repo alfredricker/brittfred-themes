@@ -42,7 +42,7 @@ in
 
   config = lib.mkIf config.programs.penumbra.enable {
     programs.penumbra = {
-      themes.url = mkDefault "https://github.com/alfredricker/brittfred-themes.git";
+      sources.brittfred.url = mkDefault "https://github.com/alfredricker/brittfred-themes.git";
       defaultTheme = mkDefault "noctalia";
     };
 
@@ -63,6 +63,7 @@ in
         "Mod+S" = bind (noctalia "panel-toggle control-center");
         "Mod+Comma" = bind (noctalia "settings-toggle");
         "Mod+Shift+W" = bind (noctalia "panel-toggle wallpaper");
+        "Mod+Shift+T" = bind (noctalia "panel-toggle penumbra/picker:panel"); # theme picker
         "Mod+Shift+Space" = bind (noctalia "bar-toggle");
         "Mod+Shift+X" = bind (noctalia "notification-clear-active");
         "Mod+Escape" = bind (noctalia "session lock");

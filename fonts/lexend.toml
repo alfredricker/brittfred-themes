@@ -4,3 +4,7 @@ description = "Wide and very easy to read."
 
 [shell]
 font_family = "Lexend"
+
+# GTK apps and Luciole (size stays as set).
+[gtk]
+font_family = "Lexend"
