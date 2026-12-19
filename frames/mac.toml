@@ -65,6 +65,15 @@ curve = "spring:1,1400"
 style = "slide"
 curve = "spring:1,800"
 
+# Resizes and reflows use niri's spring. A spring picks up from where the
+# window is when a key is pressed again; easeout would restart from rest.
+# Keep the two curves equal so a reflow never overlaps neighbours.
+[animation.windows_resize]
+curve = "spring:1,800"
+
+[animation.windows_move]
+curve = "spring:1,800"
+
 [[window_rule]]
 match.is_dialog = true
 title_bar_buttons = ["close"]
