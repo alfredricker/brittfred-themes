@@ -1,0 +1,69 @@
+# x, y: widget center as a fraction of the screen (0..1).
+# width, height: size in logical pixels on a 1920x1080 screen; scaled for others.
+# Anything else is passed to Noctalia as-is (see its desktop widget docs).
+[penumbra]
+name = "Dashboard"
+description = "Big clock, weather, the song playing, and CPU/GPU/RAM/network graphs."
+
+[[widget]]
+id = "clock_main"
+type = "clock"
+x = 0.5
+y = 0.3056
+width = 520
+height = 170
+settings = { clock_style = "digital", format = "{:%H:%M}", center_text = true, background = false, shadow = true }
+
+[[widget]]
+id = "weather_main"
+type = "weather"
+x = 0.2604
+y = 0.6667
+width = 400
+height = 300
+settings = { show_forecast = true, forecast_days = 4 }
+
+[[widget]]
+id = "media_main"
+type = "media_player"
+x = 0.5
+y = 0.6667
+width = 420
+height = 300
+settings = { layout = "vertical", album_art_background = true, audio_visualizer = true, hide_when_no_media = false }
+
+[[widget]]
+id = "sysmon_cpu"
+type = "sysmon"
+x = 0.7396
+y = 0.5639
+width = 400
+height = 64
+settings = { display = "graph", stat = "cpu_usage", stat2 = "cpu_temp", show_label = true }
+
+[[widget]]
+id = "sysmon_gpu"
+type = "sysmon"
+x = 0.7396
+y = 0.6324
+width = 400
+height = 64
+settings = { display = "graph", stat = "gpu_usage", stat2 = "gpu_temp", show_label = true }
+
+[[widget]]
+id = "sysmon_ram"
+type = "sysmon"
+x = 0.7396
+y = 0.7009
+width = 400
+height = 64
+settings = { display = "graph", stat = "ram_pct", stat2 = "swap_pct", show_label = true }
+
+[[widget]]
+id = "sysmon_net"
+type = "sysmon"
+x = 0.7396
+y = 0.7694
+width = 400
+height = 64
+settings = { display = "graph", stat = "net_rx", stat2 = "net_tx", show_label = true }

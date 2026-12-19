@@ -1,0 +1,8 @@
+name = "Playground"
+description = "Catppuccin colors, a floating bar and the playground wallpaper through the day."
+mode = "dark"
+palette = "builtin:Catppuccin"
+frame = "mac"
+wallpaper = "anime_playground"
+widgets = "corner"
+bars = "floating"

@@ -1,0 +1,12 @@
+[penumbra]
+name = "Top bar"
+description = "One full bar along the top: launcher and workspaces, clock, status icons."
+
+[bar]
+order = ["main"]
+
+[bar.main]
+position = "top"
+start = ["launcher", "workspaces"]
+center = ["clock"]
+end = ["media", "tray", "notifications", "network", "bluetooth", "volume", "brightness", "control-center", "session"]

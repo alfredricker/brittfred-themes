@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "name": "Plum",
+  "dark": {
+    "primary": "#e7a6cf",
+    "on_primary": "#3b0d2c",
+    "secondary": "#c9b4f2",
+    "on_secondary": "#2a1a4a",
+    "tertiary": "#f4c98b",
+    "on_tertiary": "#3f2600",
+    "error": "#ff8a8a",
+    "on_error": "#410005",
+    "surface": "#1c1219",
+    "on_surface": "#f1e3ec",
+    "surface_container": "#2b1e27",
+    "on_surface_variant": "#cdb7c6",
+    "outline_variant": "#4e3a48",
+    "hover": "#3a2934",
+    "on_hover": "#f1e3ec"
+  },
+  "light": {
+    "primary": "#6c2454",
+    "on_primary": "#ffffff",
+    "secondary": "#6b4fa3",
+    "on_secondary": "#ffffff",
+    "tertiary": "#8a5a00",
+    "on_tertiary": "#ffffff",
+    "error": "#ba1a1a",
+    "on_error": "#ffffff",
+    "surface": "#fbf6f9",
+    "on_surface": "#231920",
+    "surface_container": "#efe5ec",
+    "on_surface_variant": "#504349",
+    "outline_variant": "#d4c2cd",
+    "hover": "#e8d9e2",
+    "on_hover": "#231920"
+  }
+}

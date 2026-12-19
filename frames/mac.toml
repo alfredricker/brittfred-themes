@@ -1,0 +1,70 @@
+[penumbra]
+name = "Mac"
+description = "Title bars with traffic-light buttons on the left, soft shadows, pop-in windows."
+
+[appearance]
+prefer_no_csd = true
+border_width = 0
+corner_radius = 12
+corner_shape = "smooth"
+
+[appearance.title_bar]
+mode = "on"
+height = 30
+font = "Inter Bold 10"
+title_align = "center"
+button_position = "left"
+buttons = ["close", "minimize", "maximize"]
+button_size = 13
+button_gap = 8
+button_corner_radius = 7
+button_glyph = "hover"
+
+[appearance.shadow]
+enabled = true
+softness = 24
+offset_x = 0
+offset_y = 6
+
+[appearance.blur]
+enabled = true
+radius = 4
+passes = 2
+
+# The real macOS colors, over the palette ones Noctalia's template writes.
+[colors]
+shadow = "#00000060"
+
+[colors.title_bar]
+close = "#FF5F57FF"
+minimize = "#FEBC2EFF"
+maximize = "#28C840FF"
+close_glyph = "#4D0000FF"
+close_glyph_hover = "#4D0000FF"
+minimize_glyph = "#5A3A00FF"
+minimize_glyph_hover = "#5A3A00FF"
+maximize_glyph = "#003A00FF"
+maximize_glyph_hover = "#003A00FF"
+
+[animation]
+enabled = true
+duration_ms = 250
+curve = "easeout"
+
+[animation.windows_in]
+style = "popin"
+scale = 0.85
+curve = "spring:1,900"
+
+[animation.windows_out]
+style = "popin"
+scale = 0.9
+curve = "spring:1,1400"
+
+[animation.workspaces]
+style = "slide"
+curve = "spring:1,800"
+
+[[window_rule]]
+match.is_dialog = true
+title_bar_buttons = ["close"]

@@ -1,0 +1,19 @@
+[penumbra]
+name = "Floating"
+description = "A floating, rounded bar with gaps around it and capsule-shaped widgets."
+
+[bar]
+order = ["float"]
+
+[bar.float]
+position = "top"
+thickness = 38
+radius = 16
+margin_ends = 240
+margin_edge = 8
+background_opacity = 0.8
+compositor_blur = true
+capsule = true
+start = ["launcher", "workspaces", "media"]
+center = ["clock", "weather"]
+end = ["tray", "notifications", "network", "volume", "control-center", "session"]

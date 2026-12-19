@@ -1,0 +1,8 @@
+name = "Noctalia"
+description = "Midnight blue with periwinkle and soft yellow. Big dashboard of widgets."
+mode = "dark"
+palette = "builtin:Noctalia"
+frame = "minimal"
+wallpaper = "color:#070722"
+widgets = "dashboard"
+bars = "top"

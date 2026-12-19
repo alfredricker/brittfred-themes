@@ -1,0 +1,15 @@
+[penumbra]
+name = "Minimal"
+description = "Thin borders, rounded corners, light blur. No title bars."
+
+[appearance]
+prefer_no_csd = true
+border_width = 1
+corner_radius = 10
+
+[appearance.blur]
+enabled = true
+radius = 3
+
+[colors]
+shadow = "#00000070"

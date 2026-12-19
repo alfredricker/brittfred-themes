@@ -1,0 +1,8 @@
+name = "Mystical Forest"
+description = "Colors pulled from the forest wallpaper (day, evening and night versions). Frosted glass windows."
+mode = "dark"
+palette = "wallpaper:m3-content"
+frame = "glass"
+wallpaper = "anime_mystical_forest"
+widgets = "dashboard"
+bars = "floating"

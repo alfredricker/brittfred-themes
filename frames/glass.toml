@@ -1,0 +1,44 @@
+[penumbra]
+name = "Glass"
+description = "Frosted, see-through windows with a glowing border that pulses gently."
+
+[include]
+files = ["@effects/border/pulse/effect.toml"]
+
+[appearance]
+prefer_no_csd = true
+border_width = 2
+corner_radius = 14
+
+[appearance.blur]
+enabled = true
+radius = 6
+passes = 3
+noise = 0.02
+saturation = 1.2
+
+[appearance.shadow]
+enabled = true
+softness = 16
+
+[colors]
+shadow = "#00000050"
+
+[effects]
+border = "pulse"
+
+[animation.windows_in]
+style = "zoom"
+curve = "spring:1,900"
+
+[animation.workspaces]
+style = "slide"
+curve = "spring:1,800"
+
+[animation.dim_unfocused]
+enabled = true
+dim = 0.1
+
+[[window_rule]]
+opacity = 0.9
+blur = true
