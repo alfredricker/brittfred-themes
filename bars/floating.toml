@@ -11,6 +11,7 @@ thickness = 38
 radius = 16
 margin_ends = 240
 margin_edge = 8
+widget_spacing = 12 # gap between widgets (Noctalia default 6)
 background_opacity = 0.8
 compositor_blur = true
 capsule = true

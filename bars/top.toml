@@ -7,6 +7,7 @@ order = ["main"]
 
 [bar.main]
 position = "top"
+widget_spacing = 12 # gap between widgets (Noctalia default 6)
 start = ["launcher", "workspaces"]
 center = ["clock"]
 end = ["media", "tray", "notifications", "network", "bluetooth", "volume", "brightness", "control-center", "session"]

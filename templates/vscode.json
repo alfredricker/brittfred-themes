@@ -1,0 +1,405 @@
+{
+  "name": "Penumbra",
+  "type": "{{ mode }}",
+  "include": "./base.json",
+  "semanticHighlighting": true,
+  "semanticTokenColors": {
+    "namespace": "{{colors.tertiary.default.hex}}",
+    "type": "{{colors.terminal_normal_yellow.default.hex}}",
+    "class": "{{colors.terminal_normal_yellow.default.hex}}",
+    "struct": "{{colors.terminal_normal_yellow.default.hex}}",
+    "enum": "{{colors.terminal_normal_yellow.default.hex}}",
+    "interface": "{{colors.terminal_normal_yellow.default.hex}}",
+    "union": "{{colors.terminal_normal_yellow.default.hex}}",
+    "typeAlias": "{{colors.terminal_normal_yellow.default.hex}}",
+    "builtinType": "{{colors.terminal_normal_yellow.default.hex}}",
+    "typeParameter": {
+      "foreground": "{{colors.terminal_normal_yellow.default.hex}}",
+      "italic": true
+    },
+    "function": "{{colors.terminal_normal_blue.default.hex}}",
+    "method": "{{colors.terminal_normal_blue.default.hex}}",
+    "macro": "{{colors.primary.default.hex}}",
+    "decorator": "{{colors.primary.default.hex}}",
+    "attribute": "{{colors.primary.default.hex}}",
+    "builtinAttribute": "{{colors.primary.default.hex}}",
+    "derive": "{{colors.primary.default.hex}}",
+    "lifetime": {
+      "foreground": "{{colors.primary.default.hex}}",
+      "italic": true
+    },
+    "label": "{{colors.primary.default.hex}}",
+    "parameter": {
+      "foreground": "{{colors.on_surface.default.hex}}",
+      "italic": true
+    },
+    "variable": "{{colors.on_surface.default.hex}}",
+    "property": "{{colors.terminal_normal_red.default.hex}}",
+    "enumMember": "{{colors.terminal_normal_yellow.default.hex | rotate_hue -25}}",
+    "keyword": "{{colors.terminal_normal_magenta.default.hex}}",
+    "selfKeyword": {
+      "foreground": "{{colors.terminal_normal_red.default.hex}}",
+      "italic": true
+    },
+    "selfTypeKeyword": "{{colors.terminal_normal_yellow.default.hex}}",
+    "string": "{{colors.terminal_normal_green.default.hex}}",
+    "number": "{{colors.terminal_normal_yellow.default.hex | rotate_hue -25}}",
+    "boolean": "{{colors.terminal_normal_yellow.default.hex | rotate_hue -25}}",
+    "escapeSequence": "{{colors.terminal_normal_cyan.default.hex}}",
+    "formatSpecifier": "{{colors.terminal_normal_cyan.default.hex}}",
+    "comment": {
+      "foreground": "{{colors.outline.default.hex}}",
+      "italic": true
+    },
+    "operator": "{{colors.on_surface_variant.default.hex}}",
+    "punctuation": "{{colors.on_surface_variant.default.hex}}"
+  },
+  "tokenColors": [
+    {
+      "name": "Plain text",
+      "scope": [
+        "source",
+        "variable",
+        "variable.other.readwrite"
+      ],
+      "settings": {
+        "foreground": "{{colors.on_surface.default.hex}}"
+      }
+    },
+    {
+      "name": "Operators and punctuation",
+      "scope": [
+        "keyword.operator",
+        "punctuation",
+        "meta.brace",
+        "punctuation.definition.tag"
+      ],
+      "settings": {
+        "foreground": "{{colors.on_surface_variant.default.hex}}"
+      }
+    },
+    {
+      "name": "Comments",
+      "scope": [
+        "comment",
+        "punctuation.definition.comment",
+        "string.comment"
+      ],
+      "settings": {
+        "foreground": "{{colors.outline.default.hex}}",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Keywords",
+      "scope": [
+        "keyword",
+        "keyword.control",
+        "keyword.other",
+        "storage",
+        "storage.type",
+        "storage.modifier",
+        "keyword.operator.new",
+        "keyword.operator.expression",
+        "keyword.operator.logical.python",
+        "keyword.operator.word"
+      ],
+      "settings": {
+        "foreground": "{{colors.terminal_normal_magenta.default.hex}}"
+      }
+    },
+    {
+      "name": "Strings",
+      "scope": [
+        "string",
+        "string.quoted",
+        "punctuation.definition.string",
+        "markup.inline.raw",
+        "string.template",
+        "punctuation.definition.template-expression"
+      ],
+      "settings": {
+        "foreground": "{{colors.terminal_normal_green.default.hex}}"
+      }
+    },
+    {
+      "name": "Escapes, regex, placeholders",
+      "scope": [
+        "constant.character.escape",
+        "string.regexp",
+        "constant.other.placeholder",
+        "constant.character.format.placeholder",
+        "constant.other.format-spec"
+      ],
+      "settings": {
+        "foreground": "{{colors.terminal_normal_cyan.default.hex}}"
+      }
+    },
+    {
+      "name": "Numbers and constants",
+      "scope": [
+        "constant",
+        "constant.numeric",
+        "constant.language",
+        "constant.other",
+        "constant.character",
+        "support.constant",
+        "variable.other.constant",
+        "variable.other.enummember",
+        "keyword.other.unit"
+      ],
+      "settings": {
+        "foreground": "{{colors.terminal_normal_yellow.default.hex | rotate_hue -25}}"
+      }
+    },
+    {
+      "name": "Functions",
+      "scope": [
+        "entity.name.function",
+        "support.function",
+        "variable.function",
+        "entity.name.method",
+        "meta.function-call.generic",
+        "support.function.builtin"
+      ],
+      "settings": {
+        "foreground": "{{colors.terminal_normal_blue.default.hex}}"
+      }
+    },
+    {
+      "name": "Types",
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "entity.name.struct",
+        "entity.name.enum",
+        "entity.name.interface",
+        "entity.name.trait",
+        "entity.name.union",
+        "support.type",
+        "support.class",
+        "entity.other.inherited-class",
+        "storage.type.primitive",
+        "support.type.primitive",
+        "storage.type.built-in",
+        "storage.type.numeric.go",
+        "storage.type.string.go",
+        "storage.type.boolean.go",
+        "storage.type.byte.go",
+        "storage.type.error.go"
+      ],
+      "settings": {
+        "foreground": "{{colors.terminal_normal_yellow.default.hex}}"
+      }
+    },
+    {
+      "name": "Namespaces and modules",
+      "scope": [
+        "entity.name.namespace",
+        "entity.name.module",
+        "support.module",
+        "entity.name.package",
+        "entity.name.type.module",
+        "entity.name.import.go"
+      ],
+      "settings": {
+        "foreground": "{{colors.tertiary.default.hex}}"
+      }
+    },
+    {
+      "name": "Macros, decorators, attributes, lifetimes",
+      "scope": [
+        "entity.name.function.macro",
+        "support.function.macro",
+        "entity.name.function.decorator",
+        "meta.decorator",
+        "punctuation.decorator",
+        "meta.attribute",
+        "punctuation.definition.attribute",
+        "entity.name.function.preprocessor",
+        "keyword.control.directive",
+        "meta.preprocessor",
+        "storage.modifier.lifetime",
+        "entity.name.type.lifetime",
+        "punctuation.definition.lifetime",
+        "keyword.other.attribute"
+      ],
+      "settings": {
+        "foreground": "{{colors.primary.default.hex}}"
+      }
+    },
+    {
+      "name": "self / this",
+      "scope": [
+        "variable.language",
+        "variable.language.self",
+        "variable.language.this",
+        "variable.parameter.function.language.special.self"
+      ],
+      "settings": {
+        "foreground": "{{colors.terminal_normal_red.default.hex}}",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Parameters",
+      "scope": [
+        "variable.parameter",
+        "meta.function.parameters variable"
+      ],
+      "settings": {
+        "foreground": "{{colors.on_surface.default.hex}}",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Properties and fields",
+      "scope": [
+        "variable.other.property",
+        "variable.other.object.property",
+        "support.variable.property",
+        "meta.object-literal.key",
+        "support.type.property-name",
+        "variable.other.member",
+        "entity.name.variable.field",
+        "meta.field.declaration"
+      ],
+      "settings": {
+        "foreground": "{{colors.terminal_normal_red.default.hex}}"
+      }
+    },
+    {
+      "name": "Tags",
+      "scope": [
+        "entity.name.tag",
+        "meta.tag.sgml"
+      ],
+      "settings": {
+        "foreground": "{{colors.terminal_normal_red.default.hex}}"
+      }
+    },
+    {
+      "name": "Tag attributes",
+      "scope": [
+        "entity.other.attribute-name"
+      ],
+      "settings": {
+        "foreground": "{{colors.terminal_normal_yellow.default.hex | rotate_hue -25}}",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "CSS selectors and properties",
+      "scope": [
+        "entity.other.attribute-name.class.css",
+        "entity.other.attribute-name.id.css",
+        "entity.other.attribute-name.pseudo-class.css"
+      ],
+      "settings": {
+        "foreground": "{{colors.terminal_normal_yellow.default.hex}}"
+      }
+    },
+    {
+      "name": "Markdown headings",
+      "scope": [
+        "markup.heading",
+        "entity.name.section",
+        "punctuation.definition.heading"
+      ],
+      "settings": {
+        "foreground": "{{colors.primary.default.hex}}",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Markdown bold",
+      "scope": [
+        "markup.bold"
+      ],
+      "settings": {
+        "foreground": "{{colors.terminal_normal_yellow.default.hex | rotate_hue -25}}",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Markdown italic",
+      "scope": [
+        "markup.italic"
+      ],
+      "settings": {
+        "foreground": "{{colors.terminal_normal_magenta.default.hex}}",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Links",
+      "scope": [
+        "markup.underline.link",
+        "string.other.link",
+        "constant.other.reference.link"
+      ],
+      "settings": {
+        "foreground": "{{colors.terminal_normal_blue.default.hex}}"
+      }
+    },
+    {
+      "name": "Quotes",
+      "scope": [
+        "markup.quote"
+      ],
+      "settings": {
+        "foreground": "{{colors.outline.default.hex}}",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "List bullets",
+      "scope": [
+        "punctuation.definition.list",
+        "beginning.punctuation.definition.list"
+      ],
+      "settings": {
+        "foreground": "{{colors.primary.default.hex}}"
+      }
+    },
+    {
+      "name": "Diff inserted",
+      "scope": [
+        "markup.inserted",
+        "meta.diff.header.to-file"
+      ],
+      "settings": {
+        "foreground": "{{colors.terminal_normal_green.default.hex}}"
+      }
+    },
+    {
+      "name": "Diff deleted",
+      "scope": [
+        "markup.deleted",
+        "meta.diff.header.from-file"
+      ],
+      "settings": {
+        "foreground": "{{colors.terminal_normal_red.default.hex}}"
+      }
+    },
+    {
+      "name": "Diff changed",
+      "scope": [
+        "markup.changed"
+      ],
+      "settings": {
+        "foreground": "{{colors.terminal_normal_yellow.default.hex}}"
+      }
+    },
+    {
+      "name": "Invalid",
+      "scope": [
+        "invalid",
+        "invalid.illegal"
+      ],
+      "settings": {
+        "foreground": "{{colors.error.default.hex}}"
+      }
+    }
+  ]
+}

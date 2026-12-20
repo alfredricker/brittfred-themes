@@ -1,0 +1,110 @@
+/*
+ * brittfred: more colour on top of Noctalia's GTK 4 colours.
+ *
+ * Noctalia renders this from the current palette into
+ * ~/.config/gtk-4.0/brittfred.css, which gtk.css imports after noctalia.css,
+ * so whatever is set here wins. Anything not set keeps Noctalia's value.
+ *
+ *  - Header bars, sidebars, cards and popovers: the palette's surfaces with
+ *    more saturation, so they're tinted instead of grey (raise or lower the
+ *    `saturate` amounts to taste).
+ *  - Success and warning: real green and yellow (the palette's terminal
+ *    colours) instead of the secondary/tertiary accents.
+ *  - libadwaita's named colours (blue_1 .. purple_5), which apps use for
+ *    tags, charts and icons: the palette's terminal colours, so they match.
+ *
+ * Text on green/yellow uses `surface`: dark in dark mode, light in light mode,
+ * the opposite of the terminal colours in each.
+ */
+
+/* Tinted surfaces */
+@define-color headerbar_bg_color {{ colors.surface_container_low.default.hex | saturate 15 }};
+@define-color sidebar_bg_color {{ colors.surface_container.default.hex | saturate 15 }};
+@define-color card_bg_color {{ colors.surface_container.default.hex | saturate 15 }};
+@define-color popover_bg_color {{ colors.surface_container.default.hex | saturate 15 }};
+@define-color overview_bg_color {{ colors.surface_container.default.hex | saturate 15 }};
+
+/* Status colours */
+@define-color success_color {{ colors.terminal_normal_green.default.hex }};
+@define-color success_bg_color {{ colors.terminal_normal_green.default.hex }};
+@define-color success_fg_color {{ colors.surface.default.hex }};
+@define-color warning_color {{ colors.terminal_normal_yellow.default.hex }};
+@define-color warning_bg_color {{ colors.terminal_normal_yellow.default.hex }};
+@define-color warning_fg_color {{ colors.surface.default.hex }};
+
+/* libadwaita named colours */
+@define-color blue_1 {{ colors.terminal_normal_blue.default.hex | lighten 16 }};
+@define-color blue_2 {{ colors.terminal_normal_blue.default.hex | lighten 8 }};
+@define-color blue_3 {{ colors.terminal_normal_blue.default.hex }};
+@define-color blue_4 {{ colors.terminal_normal_blue.default.hex | darken 8 }};
+@define-color blue_5 {{ colors.terminal_normal_blue.default.hex | darken 16 }};
+@define-color green_1 {{ colors.terminal_normal_green.default.hex | lighten 16 }};
+@define-color green_2 {{ colors.terminal_normal_green.default.hex | lighten 8 }};
+@define-color green_3 {{ colors.terminal_normal_green.default.hex }};
+@define-color green_4 {{ colors.terminal_normal_green.default.hex | darken 8 }};
+@define-color green_5 {{ colors.terminal_normal_green.default.hex | darken 16 }};
+@define-color yellow_1 {{ colors.terminal_normal_yellow.default.hex | lighten 16 }};
+@define-color yellow_2 {{ colors.terminal_normal_yellow.default.hex | lighten 8 }};
+@define-color yellow_3 {{ colors.terminal_normal_yellow.default.hex }};
+@define-color yellow_4 {{ colors.terminal_normal_yellow.default.hex | darken 8 }};
+@define-color yellow_5 {{ colors.terminal_normal_yellow.default.hex | darken 16 }};
+@define-color orange_1 {{ colors.terminal_normal_yellow.default.hex | rotate_hue -25 | lighten 16 }};
+@define-color orange_2 {{ colors.terminal_normal_yellow.default.hex | rotate_hue -25 | lighten 8 }};
+@define-color orange_3 {{ colors.terminal_normal_yellow.default.hex | rotate_hue -25 }};
+@define-color orange_4 {{ colors.terminal_normal_yellow.default.hex | rotate_hue -25 | darken 8 }};
+@define-color orange_5 {{ colors.terminal_normal_yellow.default.hex | rotate_hue -25 | darken 16 }};
+@define-color red_1 {{ colors.terminal_normal_red.default.hex | lighten 16 }};
+@define-color red_2 {{ colors.terminal_normal_red.default.hex | lighten 8 }};
+@define-color red_3 {{ colors.terminal_normal_red.default.hex }};
+@define-color red_4 {{ colors.terminal_normal_red.default.hex | darken 8 }};
+@define-color red_5 {{ colors.terminal_normal_red.default.hex | darken 16 }};
+@define-color purple_1 {{ colors.terminal_normal_magenta.default.hex | lighten 16 }};
+@define-color purple_2 {{ colors.terminal_normal_magenta.default.hex | lighten 8 }};
+@define-color purple_3 {{ colors.terminal_normal_magenta.default.hex }};
+@define-color purple_4 {{ colors.terminal_normal_magenta.default.hex | darken 8 }};
+@define-color purple_5 {{ colors.terminal_normal_magenta.default.hex | darken 16 }};
+
+/* libadwaita 1.6+ reads these */
+:root {
+    --headerbar-bg-color: {{ colors.surface_container_low.default.hex | saturate 15 }};
+    --sidebar-bg-color: {{ colors.surface_container.default.hex | saturate 15 }};
+    --card-bg-color: {{ colors.surface_container.default.hex | saturate 15 }};
+    --popover-bg-color: {{ colors.surface_container.default.hex | saturate 15 }};
+    --overview-bg-color: {{ colors.surface_container.default.hex | saturate 15 }};
+    --success-color: {{ colors.terminal_normal_green.default.hex }};
+    --success-bg-color: {{ colors.terminal_normal_green.default.hex }};
+    --success-fg-color: {{ colors.surface.default.hex }};
+    --warning-color: {{ colors.terminal_normal_yellow.default.hex }};
+    --warning-bg-color: {{ colors.terminal_normal_yellow.default.hex }};
+    --warning-fg-color: {{ colors.surface.default.hex }};
+    --blue-1: {{ colors.terminal_normal_blue.default.hex | lighten 16 }};
+    --blue-2: {{ colors.terminal_normal_blue.default.hex | lighten 8 }};
+    --blue-3: {{ colors.terminal_normal_blue.default.hex }};
+    --blue-4: {{ colors.terminal_normal_blue.default.hex | darken 8 }};
+    --blue-5: {{ colors.terminal_normal_blue.default.hex | darken 16 }};
+    --green-1: {{ colors.terminal_normal_green.default.hex | lighten 16 }};
+    --green-2: {{ colors.terminal_normal_green.default.hex | lighten 8 }};
+    --green-3: {{ colors.terminal_normal_green.default.hex }};
+    --green-4: {{ colors.terminal_normal_green.default.hex | darken 8 }};
+    --green-5: {{ colors.terminal_normal_green.default.hex | darken 16 }};
+    --yellow-1: {{ colors.terminal_normal_yellow.default.hex | lighten 16 }};
+    --yellow-2: {{ colors.terminal_normal_yellow.default.hex | lighten 8 }};
+    --yellow-3: {{ colors.terminal_normal_yellow.default.hex }};
+    --yellow-4: {{ colors.terminal_normal_yellow.default.hex | darken 8 }};
+    --yellow-5: {{ colors.terminal_normal_yellow.default.hex | darken 16 }};
+    --orange-1: {{ colors.terminal_normal_yellow.default.hex | rotate_hue -25 | lighten 16 }};
+    --orange-2: {{ colors.terminal_normal_yellow.default.hex | rotate_hue -25 | lighten 8 }};
+    --orange-3: {{ colors.terminal_normal_yellow.default.hex | rotate_hue -25 }};
+    --orange-4: {{ colors.terminal_normal_yellow.default.hex | rotate_hue -25 | darken 8 }};
+    --orange-5: {{ colors.terminal_normal_yellow.default.hex | rotate_hue -25 | darken 16 }};
+    --red-1: {{ colors.terminal_normal_red.default.hex | lighten 16 }};
+    --red-2: {{ colors.terminal_normal_red.default.hex | lighten 8 }};
+    --red-3: {{ colors.terminal_normal_red.default.hex }};
+    --red-4: {{ colors.terminal_normal_red.default.hex | darken 8 }};
+    --red-5: {{ colors.terminal_normal_red.default.hex | darken 16 }};
+    --purple-1: {{ colors.terminal_normal_magenta.default.hex | lighten 16 }};
+    --purple-2: {{ colors.terminal_normal_magenta.default.hex | lighten 8 }};
+    --purple-3: {{ colors.terminal_normal_magenta.default.hex }};
+    --purple-4: {{ colors.terminal_normal_magenta.default.hex | darken 8 }};
+    --purple-5: {{ colors.terminal_normal_magenta.default.hex | darken 16 }};
+}

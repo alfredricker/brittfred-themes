@@ -15,6 +15,7 @@ background_opacity = 0.75
 compositor_blur = true
 shadow = false
 padding = 12
+widget_spacing = 12 # gap between widgets (Noctalia default 6)
 start = ["launcher", "active-window"]
 center = []
 end = ["media", "tray", "network", "bluetooth", "volume", "battery", "control-center", "clock"]

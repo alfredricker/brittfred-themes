@@ -18,6 +18,9 @@ let
   cfg = config.brittfred;
   inherit (lib) mkDefault;
 
+  # This repo as penumbra sees it at runtime: a clone, or a working copy.
+  themesDir = toString config.programs.penumbra.sources.brittfred.path;
+
   noctalia = cmd: "spawn noctalia msg ${cmd}";
   bind = action: mkDefault action;
   once =
@@ -164,6 +167,34 @@ in
       };
       weather.enabled = mkDefault true;
       wallpaper.fill_mode = mkDefault "crop";
+
+      # Real red/green/yellow/... in wallpaper palettes too (nudged toward the
+      # primary colour), so the templates below can use them as accents.
+      theme.terminal_colors = mkDefault "standard";
+
+      # More colour in apps, on top of Noctalia's built-in templates. The
+      # files are in templates/ and read from penumbra's copy of this repo,
+      # so editing them applies on `penumbra refresh`, with no rebuild.
+      theme.templates.user = {
+        brittfred_gtk3 = {
+          input_path = "${themesDir}/templates/gtk3.css";
+          output_path = "$XDG_CONFIG_HOME/gtk-3.0/brittfred.css";
+        };
+        brittfred_gtk4 = {
+          input_path = "${themesDir}/templates/gtk4.css";
+          output_path = "$XDG_CONFIG_HOME/gtk-4.0/brittfred.css";
+        };
+      };
     };
+
+    # Load our colours after Noctalia's. (Noctalia's GTK hook leaves gtk.css
+    # alone as long as it imports noctalia.css.)
+    xdg.configFile = lib.genAttrs [ "gtk-3.0/gtk.css" "gtk-4.0/gtk.css" ] (_: {
+      force = true;
+      text = ''
+        @import url("noctalia.css");
+        @import url("brittfred.css");
+      '';
+    });
   };
 }
