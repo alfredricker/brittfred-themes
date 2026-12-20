@@ -6,7 +6,7 @@
 # frosts (the desktop-widget blur rule in nix/home.nix), no text shadows.
 [penumbra]
 name = "Dashboard"
-description = "A glass clock with weather, the song playing and CPU, GPU, RAM and temperature bars in a row below it."
+description = "A glass clock with weather, the song playing and CPU, GPU, RAM and temperature bars in a row below it, and a calendar under the song."
 
 [[widget]]
 id = "clock_main"
@@ -33,7 +33,7 @@ x = 0.5
 y = 0.4583
 width = 280
 height = 150
-settings = { layout = "vertical", album_art_background = false, audio_visualizer = false, hide_when_no_media = false, shadow = false, background = true, background_color = "on_surface", background_opacity = 0.12, background_radius = 20, background_padding = 14 }
+settings = { layout = "vertical", album_art_background = true, album_art_blur = 48, audio_visualizer = true, hide_when_no_media = false, shadow = false, background = true, background_color = "on_surface", background_opacity = 0.12, background_radius = 20, background_padding = 14 }
 
 [[widget]]
 id = "sysmon_cpu"
@@ -70,3 +70,14 @@ y = 0.513
 width = 280
 height = 34
 settings = { display = "gauge", gauge_layout = "horizontal", stat = "cpu_temp", show_label = true, background = true, background_color = "on_surface", background_opacity = 0.12, background_radius = 12, background_padding = 6 }
+
+[[widget]]
+# Month grid with the day's events beside it (accounts: Noctalia Settings ->
+# Calendar). Wide, under the media card, as the events list needs the room.
+id = "calendar_main"
+type = "calendar"
+x = 0.5
+y = 0.6481
+width = 580
+height = 230
+settings = { show_events = true, show_week_numbers = false, show_events_location = false, background = true, background_color = "on_surface", background_opacity = 0.12, background_radius = 20, background_padding = 14 }

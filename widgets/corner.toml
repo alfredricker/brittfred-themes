@@ -6,31 +6,44 @@
 # frosts (the desktop-widget blur rule in nix/home.nix), no text shadows.
 [penumbra]
 name = "Corner"
-description = "A small glass stack in the top-right corner: clock, weather, and the song playing."
+description = "A small glass stack in the top-right corner: clock, weather, and the song playing, with a large calendar on the left."
 
 [[widget]]
 id = "clock_corner"
 type = "clock"
-x = 0.9219
-y = 0.1
-width = 260
-height = 84
-settings = { clock_style = "digital", format = "{:%I:%M}", center_text = true, shadow = false, background = true, background_color = "on_surface", background_opacity = 0.12, background_radius = 20, background_padding = 12 }
+x = 0.9115
+y = 0.1056
+width = 300
+height = 96
+settings = { clock_style = "digital", format = "{:%I:%M}", center_text = true, shadow = false, background = true, background_color = "on_surface", background_opacity = 0.12, background_radius = 20, background_padding = 14 }
 
 [[widget]]
 id = "weather_corner"
 type = "weather"
-x = 0.9219
-y = 0.187
-width = 260
-height = 84
-settings = { show_forecast = false, shadow = false, background = true, background_color = "on_surface", background_opacity = 0.12, background_radius = 20, background_padding = 12 }
+x = 0.9115
+y = 0.2037
+width = 300
+height = 96
+settings = { show_forecast = false, shadow = false, background = true, background_color = "on_surface", background_opacity = 0.12, background_radius = 20, background_padding = 14 }
 
 [[widget]]
+# The song playing: its cover, blurred, is the card; a thin visualizer runs
+# under the controls.
 id = "media_corner"
 type = "media_player"
-x = 0.9219
-y = 0.2796
-width = 260
-height = 96
-settings = { layout = "horizontal", album_art_background = false, hide_when_no_media = true, shadow = false, background = true, background_color = "on_surface", background_opacity = 0.12, background_radius = 20, background_padding = 12 }
+x = 0.9115
+y = 0.3204
+width = 300
+height = 136
+settings = { layout = "horizontal", album_art_background = true, album_art_blur = 48, audio_visualizer = true, hide_when_no_media = true, shadow = false, background = true, background_color = "on_surface", background_opacity = 0.12, background_radius = 20, background_padding = 14 }
+
+[[widget]]
+# Month grid with the day's events beside it, large, on the left side
+# (accounts: Noctalia Settings -> Calendar). Top edge level with the clock.
+id = "calendar_corner"
+type = "calendar"
+x = 0.1979
+y = 0.1954
+width = 720
+height = 290
+settings = { show_events = true, show_week_numbers = false, show_events_location = false, background = true, background_color = "on_surface", background_opacity = 0.12, background_radius = 20, background_padding = 18 }
