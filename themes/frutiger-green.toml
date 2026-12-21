@@ -1,0 +1,7 @@
+name = "Frutiger Green"
+description = "green frutiger weirdness"
+mode = "dark"
+palette = "community:Solarized Osaka"
+wallpaper = "frutiger_green"
+bars = "menubar-dock"
+font = "space-grotesk"

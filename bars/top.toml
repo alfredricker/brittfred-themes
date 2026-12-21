@@ -1,13 +1,8 @@
 [penumbra]
 name = "Top bar"
-description = "One full bar along the top: launcher and workspaces, clock, status icons."
+description = "Noctalia's own full-width bar, with a little more room between widgets."
 
+# How every bar looks. Which bars and widgets a machine has, and where they
+# sit, are set on each machine.
 [bar]
-order = ["main"]
-
-[bar.main]
-position = "top"
 widget_spacing = 12 # gap between widgets (Noctalia default 6)
-start = ["launcher", "workspaces"]
-center = ["clock"]
-end = ["media", "tray", "notifications", "network", "bluetooth", "volume", "brightness", "control-center", "session"]

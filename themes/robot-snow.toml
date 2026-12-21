@@ -1,0 +1,7 @@
+name = "Robot Snow"
+description = "cold techno"
+mode = "dark"
+palette = "community:NaySayer"
+wallpaper = "anime_cold_techno"
+bars = "menubar-dock"
+font = "iosevka-aile"

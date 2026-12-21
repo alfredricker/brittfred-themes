@@ -4,11 +4,15 @@
 # and programs.noctalia.settings; every bind and most values here are
 # mkDefault so they can be replaced one at a time.
 #
-# Keys a theme controls are deliberately absent: Umbriel applies its main
-# config.toml last, so anything set here would beat the theme. Theme-owned:
-#   Umbriel   appearance.*, colors.*, animation.*, effects.*  (frames/)
-#   Noctalia  theme palette/mode, bar.*, dock.*, desktop_widgets.*,
-#             wallpaper.default, shell.font_family  (bars/, widgets/, fonts/)
+# Keys penumbra renders are deliberately absent: Umbriel applies its main
+# config.toml last, so anything set here would beat them. Rendered:
+#   Umbriel   appearance.*, colors.*, animation.*, effects.*  (the machine's
+#             frame, programs.penumbra.frame)
+#   Noctalia  theme palette/mode, wallpaper.default, shell.font_family, and
+#             the look of the bars and dock  (palettes/, bars/, fonts/)
+# Each machine sets its own window layout (tiling/scrolling/floating), its
+# bars' widgets and position, the dock's behaviour, and its desktop widgets
+# (Noctalia's edit mode); none of these come from here or from a theme.
 {
   config,
   lib,
@@ -52,10 +56,7 @@ in
     programs.umbriel.settings = {
       input.keyboard.numlock_toggle = mkDefault true;
 
-      layout = {
-        mode = mkDefault "dwindle";
-        gap = mkDefault 8;
-      };
+      layout.gap = mkDefault 8;
 
       keybinds = {
         "Mod+Return" = once "spawn ${cfg.terminal}";

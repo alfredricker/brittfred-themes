@@ -1,0 +1,1 @@
+https://noctalia.dev/palettes

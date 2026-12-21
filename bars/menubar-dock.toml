@@ -1,12 +1,10 @@
 [penumbra]
 name = "Menu bar + dock"
-description = "A slim translucent menu bar on top and a magnifying dock at the bottom, like macOS."
+description = "A slim, flat, translucent menu bar and a magnifying dock, like macOS."
 
+# How every bar and the dock look. Which bars and widgets a machine has,
+# where they sit and whether the dock hides are set on each machine.
 [bar]
-order = ["menubar"]
-
-[bar.menubar]
-position = "top"
 thickness = 28
 radius = 0
 margin_ends = 0
@@ -16,20 +14,12 @@ compositor_blur = true
 shadow = false
 padding = 12
 widget_spacing = 12 # gap between widgets (Noctalia default 6)
-start = ["launcher", "active-window"]
-center = []
-end = ["media", "tray", "network", "bluetooth", "volume", "battery", "control-center", "clock"]
 
 [dock]
-enabled = true
-position = "bottom"
 icon_size = 48
 radius = 18
 background_opacity = 0.7
 compositor_blur = true
 magnification = true
 magnification_scale = 1.45
-show_running = true
 show_dots = true
-smart_auto_hide = true
-launcher_position = "start"

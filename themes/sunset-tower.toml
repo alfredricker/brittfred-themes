@@ -1,0 +1,7 @@
+name = "Sunset Tower"
+description = "sunset tower"
+mode = "dark"
+palette = "community:Catppuccin Macchiato Mauve"
+wallpaper = "anime_city_tower"
+bars = "menubar-dock"
+font = "inter"

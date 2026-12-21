@@ -1,0 +1,7 @@
+name = "Frutiger Airo"
+description = "white frutiger weirdness"
+mode = "dark"
+palette = "community:Murasaki"
+wallpaper = "frutiger"
+bars = "menubar-dock"
+font = "space-grotesk"
